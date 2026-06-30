@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Servicios | NEX7</title>
+    <meta
+      name="description"
+      content="Descubre los servicios de NEX7: desarrollo web, soporte IT, automatización y consultoría digital."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a href="index.html" class="logo" aria-label="NEX7 Advanced Technology Corporation">
+          <svg viewBox="0 0 340 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle logoDesc">
+            <title id="logoTitle">NEX7 Advanced Technology Corporation</title>
+            <desc id="logoDesc">Logotipo de NEX7 con texto verde sobre fondo transparente.</desc>
+            <style>
+              .brand { fill: #36d639; font-family: 'Inter', Arial, sans-serif; font-weight: 800; }
+              .tag { fill: #aeb8c7; font-family: 'Inter', Arial, sans-serif; font-size: 14px; }
+            </style>
+            <text x="0" y="46" class="brand" font-size="48">NEX7</text>
+            <text x="0" y="70" class="tag">Advanced Technology Corporation</text>
+          </svg>
+        </a>
+        <div class="nav-links">
+          <a href="about.html">Nosotros</a>
+          <a href="services.html">Servicios</a>
+          <a href="contact.html">Contacto</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Servicios dedicados para tu empresa</p>
+          <h1>Soluciones que aceleran tu transformación digital.</h1>
+          <p class="hero-text">
+            Conoce cada uno de nuestros servicios, desde desarrollo web hasta soporte IT y automatización de procesos.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section services">
+        <div class="section-title">
+          <p class="eyebrow">Nuestros servicios</p>
+          <h2>Soluciones integrales para tu empresa.</h2>
+        </div>
+        <div class="services-content">
+          <div class="service-item">
+            <h3>Desarrollo web</h3>
+            <p>Landing pages, portales y sistemas web modernos y responsivos.</p>
+          </div>
+          <div class="service-item">
+            <h3>Soporte IT</h3>
+            <p>Asistencia técnica, mantenimiento de equipos y redes.</p>
+          </div>
+          <div class="service-item">
+            <h3>Automatización</h3>
+            <p>Optimiza procesos con herramientas digitales y flujos inteligentes.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> NEX7. Todos los derechos reservados.</p>
+    </footer>
+
+    <div class="chatbot-widget">
+      <button class="chatbot-toggle" id="chatbotToggle" aria-label="Abrir chat">💬</button>
+      <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header">
+          <div>
+            <h3>Asistente NEX7</h3>
+            <p>Pregúntanos sobre la empresa</p>
+          </div>
+          <button id="chatbotClose" aria-label="Cerrar chat">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+          <div class="message bot">
+            Hola, soy el asistente de NEX7. ¿En qué te puedo ayudar?
+          </div>
+        </div>
+        <form class="chatbot-form" id="chatbotForm">
+          <input
+            type="text"
+            id="chatbotInput"
+            placeholder="Escribe tu pregunta..."
+            required
+          />
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

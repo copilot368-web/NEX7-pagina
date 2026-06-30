@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">NEX7 Advanced Technology Corporation</title>
+  <desc id="logoDesc">Logotipo de NEX7 con texto verde sobre fondo transparente.</desc>
+  <defs>
+    <style>
+      .brand { fill: #36d639; font-family: 'Inter', Arial, sans-serif; font-weight: 800; }
+      .tag { fill: #aeb8c7; font-family: 'Inter', Arial, sans-serif; font-size: 14px; }
+    </style>
+  </defs>
+  <text x="0" y="46" class="brand" font-size="48">NEX7</text>
+  <text x="0" y="70" class="tag">Advanced Technology Corporation</text>
+</svg>
